@@ -1,14 +1,11 @@
 {
     "settings": {
         "plugins_config_file": "plugins_config.json",
-        "_comment": "Point this to plugins_config_portrait.json / _landscape.json for different orientations. No code changes needed."
+        "_comment": "Point this to plugins_config_portrait.json / _landscape.json for different orientations."
     },
     "types": {
         "template_plugin": {
             "entrypoint": "plugins._template.plugin:TemplatePlugin",
-            "type_config": {
-                "test_param": "hello from registry"
-            },
             "required": [],
             "optional": ["test_param", "color", "speed"]
         },
@@ -23,6 +20,27 @@
             },
             "required": [],
             "optional": ["animation_speed", "donut", "show_legend", "loop", "title", "data_file"]
+        },
+        "programming_languages": {
+            "entrypoint": "plugins.programming_languages.plugin:ProgrammingLanguagesPlugin",
+            "type_config": {
+                "animation_speed": 1.0,
+                "loop": true,
+                "title": "Programming Language Popularity"
+            },
+            "required": [],
+            "optional": ["animation_speed", "loop", "title", "data_file"]
+        },
+        "global_temperatures": {
+            "entrypoint": "plugins.global_temperatures.plugin:GlobalTemperaturesPlugin",
+            "type_config": {
+                "animation_speed": 1.0,
+                "loop": true,
+                "title": "Global Temperature Anomaly",
+                "show_fill": true
+            },
+            "required": [],
+            "optional": ["animation_speed", "loop", "title", "show_fill", "data_file"]
         }
     }
 }

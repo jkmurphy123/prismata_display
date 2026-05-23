@@ -1,0 +1,1 @@
+# global_temperatures plugin

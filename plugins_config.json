@@ -6,12 +6,25 @@
             "donut": false,
             "show_legend": true,
             "loop": true,
-            "title": "Browser Market Share 1994–2022"
+            "title": "Browser Market Share 1994\u20132022"
         },
         "1": {
+            "type": "programming_languages",
+            "animation_speed": 1.2,
+            "loop": true,
+            "title": "Programming Language Popularity 2004\u20132024"
+        },
+        "2": {
+            "type": "global_temperatures",
+            "animation_speed": 1.0,
+            "loop": true,
+            "title": "Global Temperature Anomaly",
+            "show_fill": true
+        },
+        "3": {
             "type": "template_plugin",
-            "color": "#ff6644",
-            "speed": 1.0
+            "color": "#9966ff",
+            "speed": 0.8
         }
     }
 }
