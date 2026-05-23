@@ -11,6 +11,18 @@
             },
             "required": [],
             "optional": ["test_param", "color", "speed"]
+        },
+        "browser_market_share": {
+            "entrypoint": "plugins.browser_market_share.plugin:BrowserSharePlugin",
+            "type_config": {
+                "animation_speed": 1.0,
+                "donut": false,
+                "show_legend": true,
+                "loop": true,
+                "title": "Browser Market Share"
+            },
+            "required": [],
+            "optional": ["animation_speed", "donut", "show_legend", "loop", "title", "data_file"]
         }
     }
 }

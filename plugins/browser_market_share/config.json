@@ -1,0 +1,8 @@
+{
+    "_comment": "Defaults for browser_market_share plugin.",
+    "animation_speed": 1.0,
+    "donut": false,
+    "show_legend": true,
+    "loop": true,
+    "title": "Browser Market Share"
+}

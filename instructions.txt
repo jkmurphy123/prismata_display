@@ -1,0 +1,29 @@
+bash
+    cd /home/ubuntu/ai_projects/prismata_display
+    
+    Windowed dev mode (1280x720)
+    .venv/bin/python controller.py --windowed
+    
+    Fullscreen kiosk mode
+    .venv/bin/python controller.py --windowed --w 1920 --h 1080   # custom size window
+    .venv/bin/python controller.py                                 # true fullscreen
+    
+    
+    Optional flags:
+    
+    
+    --windowed              run in a window instead of fullscreen
+    --w 1280 --h 720        set window size (default 1280x720)
+    --plugin 1              start on plugin slot 1 instead of 0
+    
+    
+    Controls:
+    
+    
+    ← →    switch to previous/next plugin (crossfade)
+    ESC    quit
+    Q      quit
+    
+    
+    That's it. No build step, no config editing needed — it's already wired for
+    slot 0 = browser market share, slot 1 = template plugin.
