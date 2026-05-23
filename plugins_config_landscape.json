@@ -1,0 +1,10 @@
+{
+    "plugins": {
+        "0": {
+            "type": "template_plugin",
+            "color": "#44ff88",
+            "speed": 1.0,
+            "_comment": "Landscape orientation config"
+        }
+    }
+}

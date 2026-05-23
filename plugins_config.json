@@ -1,0 +1,10 @@
+{
+    "plugins": {
+        "0": {
+            "type": "template_plugin",
+            "color": "#4488ff",
+            "speed": 1.0,
+            "_comment": "Replace with your first real plugin — e.g., browser_market_share"
+        }
+    }
+}

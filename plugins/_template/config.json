@@ -1,0 +1,6 @@
+{
+    "_comment": "Default config for template plugin. Override in plugins_config.json.",
+    "color": "#ff6644",
+    "speed": 1.0,
+    "test_param": "hello"
+}

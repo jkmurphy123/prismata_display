@@ -1,0 +1,10 @@
+{
+    "plugins": {
+        "0": {
+            "type": "template_plugin",
+            "color": "#ff8844",
+            "speed": 1.0,
+            "_comment": "Portrait orientation config"
+        }
+    }
+}

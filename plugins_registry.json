@@ -1,0 +1,16 @@
+{
+    "settings": {
+        "plugins_config_file": "plugins_config.json",
+        "_comment": "Point this to plugins_config_portrait.json / _landscape.json for different orientations. No code changes needed."
+    },
+    "types": {
+        "template_plugin": {
+            "entrypoint": "plugins._template.plugin:TemplatePlugin",
+            "type_config": {
+                "test_param": "hello from registry"
+            },
+            "required": [],
+            "optional": ["test_param", "color", "speed"]
+        }
+    }
+}
