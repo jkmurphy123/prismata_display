@@ -12,10 +12,8 @@
         "browser_market_share": {
             "entrypoint": "plugins.browser_market_share.plugin:BrowserSharePlugin",
             "type_config": {
-                "animation_speed": 1.0,
-                "donut": false,
-                "show_legend": true,
-                "loop": true,
+                "animation_speed": 1.0, "donut": false,
+                "show_legend": true, "loop": true,
                 "title": "Browser Market Share"
             },
             "required": [],
@@ -24,8 +22,7 @@
         "programming_languages": {
             "entrypoint": "plugins.programming_languages.plugin:ProgrammingLanguagesPlugin",
             "type_config": {
-                "animation_speed": 1.0,
-                "loop": true,
+                "animation_speed": 1.0, "loop": true,
                 "title": "Programming Language Popularity"
             },
             "required": [],
@@ -34,13 +31,29 @@
         "global_temperatures": {
             "entrypoint": "plugins.global_temperatures.plugin:GlobalTemperaturesPlugin",
             "type_config": {
-                "animation_speed": 1.0,
-                "loop": true,
-                "title": "Global Temperature Anomaly",
-                "show_fill": true
+                "animation_speed": 1.0, "loop": true,
+                "title": "Global Temperature Anomaly", "show_fill": true
             },
             "required": [],
             "optional": ["animation_speed", "loop", "title", "show_fill", "data_file"]
+        },
+        "energy_production": {
+            "entrypoint": "plugins.energy_production.plugin:EnergyProductionPlugin",
+            "type_config": {
+                "animation_speed": 1.0, "loop": true,
+                "title": "Global Energy by Source"
+            },
+            "required": [],
+            "optional": ["animation_speed", "loop", "title", "data_file"]
+        },
+        "music_genres": {
+            "entrypoint": "plugins.music_genres.plugin:MusicGenresPlugin",
+            "type_config": {
+                "animation_speed": 1.0, "loop": true,
+                "title": "Music Genre Popularity"
+            },
+            "required": [],
+            "optional": ["animation_speed", "loop", "title", "data_file"]
         }
     }
 }
